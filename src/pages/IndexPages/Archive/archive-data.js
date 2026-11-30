@@ -1416,5 +1416,117 @@ export const archiveItems = [
     isOtherWays: false
   },
 
+  //26.11.29일 정리
+  {
+    id: '65',
+    name: 'Speculative Co-Imagination: Participatory Visualization Informed by Design Fiction',
+    publishedAt: '2026-06-01',
+    question: '미래의 도시 하늘을 시민들이 함께 디자인한다면, 누구의 가치가 드러날까?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+    tags: {
+      topics: ['사변적 공동 상상', '참여형 시각화', '디자인 픽션', '도시의 미래', '사회기술적 시스템'],
+      methods: ['디자인 픽션', '참여형 데이터 시각화', '가상 시스템 모델링', '협상적 시각화', '디자인 프레임워크 개발'],
+      perspectives: ['집단적 미래 상상', '참여적 미래탐색', '다원적 미래', '가치의 충돌과 협상', '시스템적 사고'],
+      findings: ['디자인 픽션과 참여형 시각화를 결합한 사변적 공동 상상 프레임워크 제안', '참여자의 입력과 상호작용을 통해 미래 서사가 변화하는 구조 탐색', '시각화를 정보 전달 수단에서 집단적 미래 탐구의 매체로 확장'],
+    },
+
+    image: './archive/65.png',
+    imageAlt: 'ESpeculative Co-Imagination: Participatory Visualization Informed by Design Fiction',
+    imageCredit: '',
+    sourceUrl: 'https://dl.designresearchsociety.org/drs-conference-papers/drs2026/researchpapers/114/',
+    newsletterUrl: '',
+    isOtherWays: false
+  },
+  {
+    id: '66',
+    name: 'Experiencing the Future Mundane: Configuring Design Fiction as Breaching Experiment',
+    publishedAt: '2025-03-12',
+    question: '익숙한 일상을 낯설게 만들면 미래 기술의 숨은 문제를 발견할 수 있을까?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+    tags: {
+      topics: ['미래의 일상', '적응형 미디어', '일상적 기술 경험', '사회적 규범', '암묵적 기대'],
+      methods: ['위반 실험(Breaching Experiment)', '디자인 픽션', '경험적 프로토타이핑', '참여자 인터뷰', '4Cs 프레임워크'],
+      perspectives: ['민속방법론(Ethnomethodology)', '일상의 낯설게 하기', '경험적 미래(Experiential Futures)', '사회문화적 기술 수용', '현재와 미래의 연속성'],
+      findings: ['디자인 픽션과 위반 실험을 결합한 미래 경험 연구 방법 제안', '익숙한 일상의 질서를 변화시켜 암묵적인 사회적 기대를 드러내는 가능성 탐색', '미래 기술 경험을 구성하기 위한 네 가지 설계 요소 도출', '문화적 맥락에 따른 일상적 기대의 차이 고려 필요성'],
+    },
+
+    image: './archive/66.png',
+    imageAlt: 'Experiencing the Future Mundane: Configuring Design Fiction as Breaching Experiment',
+    imageCredit: '',
+    sourceUrl: 'https://pure.aber.ac.uk/ws/portalfiles/portal/96565685/Article.pdf',
+    newsletterUrl: '',
+    isOtherWays: false
+  },
+  {
+    id: '67',
+    name: 'AI & The Oracle: Future Interfacing Technical Objects and the Reflexive Practitioner in Futures Studies',
+    publishedAt: '2026-03-06',
+    question: 'AI가 미래를 상상해 줄 때, 우리는 어떤 미래를 상상하지 못하게 될까?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+    tags: {
+      topics: ['생성형 AI', '미래탐색 도구', '인간의 상상력', '기술적 매개', '미래 지식의 생산'],
+      methods: ['미디어 고고학적 분석', '미래탐색 도구 비교', '디자인 사례 분석', '민족지적 경험 미래(EXF)', '프로보타입(Provotype)'],
+      perspectives: ['성찰적 실천가(Reflexive Practitioner)', '기술의 비중립성', '비판적 미래학', '인간과 기술의 관계', '상상력의 기술적 매개'],
+      findings: ['역사적 미래탐색 도구와 생성형 AI에 내재한 세계관 및 가치 비교', '미래탐색 도구가 인간의 상상 가능성을 형성하고 제한할 수 있다는 관점 제시', 'AI를 미래의 권위 있는 예측자가 아닌 비판적 해석과 대화의 매체로 활용할 필요성 제안'],
+    },
+
+    image: './archive/67.jpg',
+    imageAlt: 'AI & The Oracle: Future Interfacing Technical Objects and the Reflexive Practitioner in Futures Studies',
+    imageCredit: '',
+    sourceUrl: 'https://journals.sagepub.com/doi/10.1177/19467567261428539',
+    newsletterUrl: '',
+    isOtherWays: false
+  },
+  {
+    id: '68',
+    name: 'ASeeding Transformation: Growing Imagination, Hope, and Agency Through Embodied, Arts-Based Futures Practice',
+    publishedAt: '2026-11-29',
+    question: '미래를 상상할 힘은 가르치는 것이 아니라 기르는 것일까?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+    tags: {
+      topics: ['미래 상상력', '희망', '주체성(Agency)', '신체 기반 미래탐색', '예술 기반 미래탐색', '사회적 전환'],
+      methods: ['문헌 연구', '전문가 인터뷰', '참여형 워크숍', '신체 기반 실천(Embodied Practice)', '예술 기반 실천(Arts-based Practice)', '공동 세계 구축(Worldbuilding)', '발아 모델(Germination Model) 개발'],
+      perspectives: ['체화된 인지(Embodied Cognition)', '비판적 희망(Critical Hope)', '욕망 기반 미래탐색(Desire-based Futures)', '탈식민적 미래탐색(Decolonial Futures)', '집단적 미래 상상', '관계적 세계관'],
+      findings: ['상상력과 희망 및 주체성을 활성화하기 위한 아홉 단계의 발아 모델 제안', '상상력을 개인의 능력보다 환경과 관계 속에서 발현되는 역량으로 재해석', '신체적 감각과 예술적 실천을 결합한 미래탐색의 가능성 탐구', '개인적 상상에서 집단적 변화와 실천으로 이어지는 미래탐색 과정 제안'],
+    },
+
+    image: './archive/68.png',
+    imageAlt: 'Seeding Transformation: Growing Imagination, Hope, and Agency Through Embodied, Arts-Based Futures Practice',
+    imageCredit: '',
+    sourceUrl: 'https://openresearch.ocadu.ca/id/eprint/5119/1/Blanke%20and%20Cascelli_2026_MDES_SFI_MRP.pdf',
+    newsletterUrl: '',
+    isOtherWays: false
+  },
+  {
+    id: '69',
+    name: 'Co-Designing Futuring Capacities in Municipalities: Futures Bazaar Goes National',
+    publishedAt: '2026-05-13',
+    question: '미래를 함께 상상하는 워크숍은 어떻게 실제 정책 변화로 이어질 수 있을까?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+    tags: {
+      topics: ['공공부문 미래탐색', '지방자치단체', '미래 리터러시', '조직 변화', '참여적 거버넌스', '제도적 전환'],
+      methods: ['퓨처스 바자(Futures Bazaar)', '공동 디자인(Co-design)', '참여형 미래 워크숍', '미래 사물 제작', '경험적 미래(Experiential Futures)', '참여 관찰', '설문 조사'],
+      perspectives: ['민주적 미래탐색', '집단적 미래 상상', '조직적 미래 역량(Futuring Capacities)', '제도적 권력관계', '전략적 미래탐색', '상상과 실천의 연결'],
+      findings: ['13개 지방자치단체에서 참여형 미래탐색 방법의 적용 가능성과 한계 탐구', '놀이와 미래 사물 제작을 통한 기존 조직의 사고방식 및 대화 방식 확장 가능성 확인', '조직문화와 권력관계 및 자원 부족이 미래 상상의 실천을 제약하는 요인으로 작용', '일회성 워크숍을 넘어 지속적인 미래탐색 역량과 제도적 지원 체계 구축의 필요성 제시'],
+    },
+
+    image: './archive/69.png',
+    imageAlt: 'Co-Designing Futuring Capacities in Municipalities: Futures Bazaar Goes National',
+    imageCredit: '',
+    sourceUrl: 'https://www.cogitatiopress.com/urbanplanning/article/view/11622',
+    newsletterUrl: '',
+    isOtherWays: false
+  },
+
 
 ];

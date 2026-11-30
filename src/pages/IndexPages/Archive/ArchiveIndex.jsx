@@ -554,7 +554,7 @@ export default function ArchiveIndex({
                       <p>{item.name}</p>
                     </div>
 
-                    <ul className={styles.cardTags}>
+                    {/* <ul className={styles.cardTags}>
                       {getTagValues(item, 'findings').map(tag => {
                         const selected = activeTags.findings.includes(tag);
 
@@ -571,7 +571,7 @@ export default function ArchiveIndex({
                           </li>
                         );
                       })}
-                    </ul>
+                    </ul> */}
 
                     <div className={styles.cardFooter}>
                       {url ? (

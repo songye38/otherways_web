@@ -349,6 +349,9 @@
 .question {
     margin-top: 22px;
     padding-left: 14px;
+    padding-bottom:8px;
+    padding-top:8px;
+    margin-bottom:12px;
     border-left: 2px solid #e9c6dc;
 }
 
@@ -361,7 +364,7 @@
 .question p {
     margin: 0px 0 0;
     font-size: 17px;
-    line-height: 1.75;
+    line-height: 1.5;
     letter-spacing: -.02em;
     word-break: keep-all;
     overflow-wrap: anywhere;
