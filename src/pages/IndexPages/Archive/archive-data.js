@@ -1458,7 +1458,7 @@ export const archiveItems = [
     imageAlt: 'Experiencing the Future Mundane: Configuring Design Fiction as Breaching Experiment',
     imageCredit: '',
     sourceUrl: 'https://pure.aber.ac.uk/ws/portalfiles/portal/96565685/Article.pdf',
-    newsletterUrl: '',
+    newsletterUrl: 'https://makeways.stibee.com/p/11',
     isOtherWays: false
   },
   {
@@ -1502,7 +1502,7 @@ export const archiveItems = [
     imageAlt: 'Seeding Transformation: Growing Imagination, Hope, and Agency Through Embodied, Arts-Based Futures Practice',
     imageCredit: '',
     sourceUrl: 'https://openresearch.ocadu.ca/id/eprint/5119/1/Blanke%20and%20Cascelli_2026_MDES_SFI_MRP.pdf',
-    newsletterUrl: '',
+    newsletterUrl: 'https://makeways.stibee.com/p/11',
     isOtherWays: false
   },
   {
@@ -1524,7 +1524,7 @@ export const archiveItems = [
     imageAlt: 'Co-Designing Futuring Capacities in Municipalities: Futures Bazaar Goes National',
     imageCredit: '',
     sourceUrl: 'https://www.cogitatiopress.com/urbanplanning/article/view/11622',
-    newsletterUrl: '',
+    newsletterUrl: 'https://makeways.stibee.com/p/11',
     isOtherWays: false
   },
 
