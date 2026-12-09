@@ -1602,7 +1602,7 @@ export const archiveItems = [
   ],
 },
 
-    image: './archive/72.jpeg',
+    image: './archive/72.jpg',
     imageAlt: 'A journey to literacy in design futures: Revelations from the global southh',
     imageCredit: '',
     sourceUrl: 'https://www.tandfonline.com/doi/full/10.1080/14606925.2024.2443700',
