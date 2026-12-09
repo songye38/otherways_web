@@ -1551,8 +1551,7 @@ export const archiveItems = [
     image: './archive/70.png',
     imageAlt: 'Co-experiential futuring: Where speculative design and arts meet futures studies',
     imageCredit: '',
-    sourceUrl: 'https://pdf.sciencedirectassets.com/271788/1-s2.0-S0016328724X00117/1-s2.0-S0016328725000126/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjECUaCXVzLWVhc3QtMSJHMEUCIQD%2BaTehqntjq2qA4%2BuZbhOuISDV0AUbeo2Rf9YSCfGheQIgPe4WQ7BWRCwQPNquGHWyh9TXEeQCnHhldNwS6qKuZbgquwUI7v%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAFGgwwNTkwMDM1NDY4NjUiDB1%2FmDsR3czFk7dRSCqPBUUkIK%2FAFewDAqEA%2FtR3sBNZXNBWqT%2Fkfhz2ow1bxw1adz3kWSKAuahpDfRGP5RWsLNlKWamKlzkzePXu4bJu49ySFJH9uhVm%2Bcg8ZfPZOUZJbOBhLLBE3d3Bj5ctI%2FVSD6Mj0xZK3nStXIPi%2BWhAiNo6Ym1DWP6%2Bur6JWUtH%2BNb%2BMTg9XDtyH1wk6xCxjtG0yPpoPu%2FNnrO%2FCg1LVVzmX5H4C1%2BmVquQkGN27YGTg1zbA41ONQtZwFSNtF3xvynoV2Ngx%2B9upBuutDjWxgDVdTN%2F4Jz%2B5SzsBpJI%2FK0ibaFJIfImqY%2FjZ8hollqTatR0ZvxQ1VhHkKgir6vikm7QhbxnavWooUubjCoNxUeDbvJLFl800vdP%2BIL4QBlChDXcyPjv9neXpufM%2Fcs0c0fnW%2FHr1zLRxh1IJdQ2JsED3Ubt1IKKKnn%2Bw87q4J0NtJSwc3nb75sKCLBGAplyqu3rtABTaQly%2FQpr%2F6KDur7UznlPBff6OH3d%2Bv9pE1xY9LBtoyex0IF%2B8uPYrhcTQTN85mJ7vqiJDN8J9dUnn5lFCHCqOBmQfhgbJNGqUn5sFlIVDSPj3ricE6ZonTX3AI1VRlhlJF7OGV6jUfITmfXZ5mQ5D9cRAszZ%2FhFDSWl614eUcMGQ%2FVziFq7LW4cPUg9nPLoY5d%2BG6vVD4CV9dFIvCkpzjxkaAvfkfmCpfYvpQp9OlZNfKC6a8x%2FpuXTQEiCpzCdBGtXx%2FHLAULfz7aSpt5Sc%2FkWpYzUWlzuphIOhvcMkbTPSTusAro%2FrYyeO%2Bbv%2FKNGu8lq3J5670w2lEWBnRz9yWwSZt32Y6dm832ur%2B12hU5lKvIxHk2hIYRjzIRJjXMx%2BGleymILsi3swLvUtN4wncDj2AY6sQEsjDJ0LC7uWhdDWbbPeIytmKHIoZ9%2FivogGsR0wLUQNW%2FDXat4h5fU5CHrVQvQxuP31PMvJ%2B41DrDg6qoEfa8nwNQqYxl0P1j5CeGXq3JKEjW0Q3uE6sTbFQ8KtPajmTI5b7loVPmRFZrwlI%2B%2BP4IgOqSL3mKYo7t0uRGoCyRSU%2F8UrB6OuHB2SEbLsp%2FW%2F8H43J5Cjfi0OWZdXffU3ah9fx86axoE32zQivI5o8AwDvA%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261209T054056Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTYYJCDNP5H%2F20261209%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=96bae717524770a8e4c6452e2fdd4e68aca3000046b573e738a77e32540426ea&hash=642479e8e0509f954e984b52daf54c7bb2adc6c410f549762bd0479688b93bc7&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S0016328725000126&tid=spdf-f33452b9-f776-4a37-8c77-7f1ce7e4a9d1&sid=32ac54c331a0e34b0208fd44711bf47a6448gxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=111d0e52545f010a5b00&rr=a671ad8daccc1a22&cc=kr',
-    newsletterUrl: '',
+    sourceUrl: 'https://www.sciencedirect.com/science/article/pii/S0016328725000126',
     isOtherWays: false
   },
   {
@@ -1579,7 +1578,7 @@ export const archiveItems = [
     imageAlt: 'Post-Futures: A Speculative Design Method Integrating Data Fiction for Design-Futures Education',
     imageCredit: '',
     sourceUrl: 'https://dl.designresearchsociety.org/eksig/eksig2025/researchpapers/23/',
-    newsletterUrl: '',
+    newsletterUrl: 'https://makeways.stibee.com/p/12',
     isOtherWays: false
   },
    {
@@ -1633,7 +1632,7 @@ export const archiveItems = [
     imageAlt: 'Reframing cityLabs: Worldbuilding as situated pedagogy for public design learning',
     imageCredit: '',
     sourceUrl: 'https://dl.designresearchsociety.org/drs-conference-papers/drs2026/researchpapers/408/',
-    newsletterUrl: '',
+    newsletterUrl: 'https://makeways.stibee.com/p/12',
     isOtherWays: false
   },
   {
@@ -1660,7 +1659,7 @@ export const archiveItems = [
     imageAlt: 'Food for thought: exploring the future of food through AI-supported design fictions',
     imageCredit: '',
     sourceUrl: 'https://www.cambridge.org/core/journals/proceedings-of-the-design-society/article/food-for-thought-exploring-the-future-of-food-through-aisupported-design-fictions/F45AC7BFDE387556429134B8FF7527C5',
-    newsletterUrl: '',
+    newsletterUrl: 'https://makeways.stibee.com/p/12',
     isOtherWays: false
   },
   
