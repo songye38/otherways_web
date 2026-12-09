@@ -1527,6 +1527,143 @@ export const archiveItems = [
     newsletterUrl: 'https://makeways.stibee.com/p/11',
     isOtherWays: false
   },
+  //26.12.9일 정리
+    {
+    id: '70',
+    name: 'Co-experiential futuring: Where speculative design and arts meet futures studies',
+    publishedAt: '2025-05-01',
+    question: '미래를 상상하는 것과 미래를 살아보는 것은 어떻게 다를까?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+    tags: {
+  topics: ['경험적 미래탐색', '예술 기반 미래탐색', '미래 리터러시', '전문직 교육', '의료의 미래', '미래 변화 대응 역량'],
+  methods: ['공동 경험적 미래탐색(Co-experiential Futuring)', '경험적 미래(Experiential Futures)', '미래 역할극(Role-playing)', '미래 시나리오', '물리적 프로토타이핑', '예술적 개입(Artistic Intervention)', '참여형 미래 워크숍'],
+  perspectives: ['체화된 미래 상상(Embodied Futuring)', '집단적 미래 상상', '감각적 미래 경험', '학제 간 미래탐색', '미래에 대한 주체성', '상상과 실천의 연결'],
+  findings: [
+    '물리적 환경 구성과 역할 수행을 통해 추상적인 미래를 구체적인 경험으로 전환',
+    '예술적 개입을 통해 미래 기술과 직업에 관한 기존 가정을 재검토',
+    '미래의 역할과 일상에 대한 경험을 통해 변화의 가능성과 잠재적 문제 탐색',
+    '스페큘러티브 디자인과 예술 및 미래학을 결합한 경험 중심 미래탐색 접근 제시'
+  ],
+},
+
+    image: './archive/70.png',
+    imageAlt: 'Co-experiential futuring: Where speculative design and arts meet futures studies',
+    imageCredit: '',
+    sourceUrl: 'https://pdf.sciencedirectassets.com/271788/1-s2.0-S0016328724X00117/1-s2.0-S0016328725000126/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjECUaCXVzLWVhc3QtMSJHMEUCIQD%2BaTehqntjq2qA4%2BuZbhOuISDV0AUbeo2Rf9YSCfGheQIgPe4WQ7BWRCwQPNquGHWyh9TXEeQCnHhldNwS6qKuZbgquwUI7v%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAFGgwwNTkwMDM1NDY4NjUiDB1%2FmDsR3czFk7dRSCqPBUUkIK%2FAFewDAqEA%2FtR3sBNZXNBWqT%2Fkfhz2ow1bxw1adz3kWSKAuahpDfRGP5RWsLNlKWamKlzkzePXu4bJu49ySFJH9uhVm%2Bcg8ZfPZOUZJbOBhLLBE3d3Bj5ctI%2FVSD6Mj0xZK3nStXIPi%2BWhAiNo6Ym1DWP6%2Bur6JWUtH%2BNb%2BMTg9XDtyH1wk6xCxjtG0yPpoPu%2FNnrO%2FCg1LVVzmX5H4C1%2BmVquQkGN27YGTg1zbA41ONQtZwFSNtF3xvynoV2Ngx%2B9upBuutDjWxgDVdTN%2F4Jz%2B5SzsBpJI%2FK0ibaFJIfImqY%2FjZ8hollqTatR0ZvxQ1VhHkKgir6vikm7QhbxnavWooUubjCoNxUeDbvJLFl800vdP%2BIL4QBlChDXcyPjv9neXpufM%2Fcs0c0fnW%2FHr1zLRxh1IJdQ2JsED3Ubt1IKKKnn%2Bw87q4J0NtJSwc3nb75sKCLBGAplyqu3rtABTaQly%2FQpr%2F6KDur7UznlPBff6OH3d%2Bv9pE1xY9LBtoyex0IF%2B8uPYrhcTQTN85mJ7vqiJDN8J9dUnn5lFCHCqOBmQfhgbJNGqUn5sFlIVDSPj3ricE6ZonTX3AI1VRlhlJF7OGV6jUfITmfXZ5mQ5D9cRAszZ%2FhFDSWl614eUcMGQ%2FVziFq7LW4cPUg9nPLoY5d%2BG6vVD4CV9dFIvCkpzjxkaAvfkfmCpfYvpQp9OlZNfKC6a8x%2FpuXTQEiCpzCdBGtXx%2FHLAULfz7aSpt5Sc%2FkWpYzUWlzuphIOhvcMkbTPSTusAro%2FrYyeO%2Bbv%2FKNGu8lq3J5670w2lEWBnRz9yWwSZt32Y6dm832ur%2B12hU5lKvIxHk2hIYRjzIRJjXMx%2BGleymILsi3swLvUtN4wncDj2AY6sQEsjDJ0LC7uWhdDWbbPeIytmKHIoZ9%2FivogGsR0wLUQNW%2FDXat4h5fU5CHrVQvQxuP31PMvJ%2B41DrDg6qoEfa8nwNQqYxl0P1j5CeGXq3JKEjW0Q3uE6sTbFQ8KtPajmTI5b7loVPmRFZrwlI%2B%2BP4IgOqSL3mKYo7t0uRGoCyRSU%2F8UrB6OuHB2SEbLsp%2FW%2F8H43J5Cjfi0OWZdXffU3ah9fx86axoE32zQivI5o8AwDvA%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261209T054056Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTYYJCDNP5H%2F20261209%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=96bae717524770a8e4c6452e2fdd4e68aca3000046b573e738a77e32540426ea&hash=642479e8e0509f954e984b52daf54c7bb2adc6c410f549762bd0479688b93bc7&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S0016328725000126&tid=spdf-f33452b9-f776-4a37-8c77-7f1ce7e4a9d1&sid=32ac54c331a0e34b0208fd44711bf47a6448gxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=111d0e52545f010a5b00&rr=a671ad8daccc1a22&cc=kr',
+    newsletterUrl: '',
+    isOtherWays: false
+  },
+  {
+    id: '71',
+    name: 'Post-Futures: A Speculative Design Method Integrating Data Fiction for Design-Futures Education',
+    publishedAt: '2025-01-01',
+    question: '아직 존재하지 않는 데이터로 미래를 연구할 수 있을까?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+    tags: {
+  topics: ['데이터 픽션', '디자인 교육', '미래 리터러시', '미래 데이터', 'SF와 디자인', '미래 상상력'],
+  methods: ['데이터 픽션(Data Fiction)', '스페큘러티브 디자인(Speculative Design)', 'SF 분석', '미래 시나리오', '월드빌딩(Worldbuilding)', '디자인 픽션(Design Fiction)'],
+  perspectives: ['데이터 기반 미래 상상', '허구를 통한 지식 탐구', '미래의 불확실성', '기존 데이터의 한계', '비판적 미래 리터러시', '실험적 디자인 교육'],
+  findings: [
+    '실제 데이터가 존재하지 않는 미래를 탐구하기 위한 가상 데이터 활용 방법 제안',
+    'SF의 허구적 정보를 미래 디자인의 탐구 재료로 활용',
+    '데이터 픽션과 스페큘러티브 디자인을 결합한 단계적 교육 방법론 제시',
+    '미래 디자인 교육에서 데이터와 허구를 연결하는 새로운 접근 탐구'
+  ],
+},
+
+    image: './archive/71.png',
+    imageAlt: 'Post-Futures: A Speculative Design Method Integrating Data Fiction for Design-Futures Education',
+    imageCredit: '',
+    sourceUrl: 'https://dl.designresearchsociety.org/eksig/eksig2025/researchpapers/23/',
+    newsletterUrl: '',
+    isOtherWays: false
+  },
+   {
+    id: '72',
+    name: 'A journey to literacy in design futures: Revelations from the global southh',
+    publishedAt: '2025-01-08',
+    question: '우리가 상상하는 미래에는 왜 특정 문화의 가치관이 반복될까?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+    tags: {
+  topics: ['미래 리터러시', '글로벌 사우스(Global South)', '디자인 교육', '탈식민주의', '문화적 다양성', '미래 상상력'],
+  methods: ['미래 시나리오', '스페큘러티브 디자인(Speculative Design)', '문화적 맥락 탐구', '디자인 교육 사례 연구', '학생 프로젝트 비교 분석'],
+  perspectives: ['탈식민주의적 미래탐색(Decolonial Futuring)', '다원적 미래(Plural Futures)', '문화적 세계관', '지역적 지식', '인식론적 다양성', '서구 중심 미래관 비판'],
+  findings: [
+    '남아프리카공화국의 디자인 교육 사례를 통해 미래 리터러시의 문화적 맥락 탐구',
+    '학습자의 사회문화적 배경과 세계관을 미래 상상의 중요한 자원으로 조명',
+    '서구 중심의 미래 담론을 넘어 다양한 지역적 관점에서 미래를 구성할 필요성 제시',
+    '디자인 미래 교육에서 문화적 다양성과 복수의 미래 가능성을 고려하는 접근 강조'
+  ],
+},
+
+    image: './archive/72.jpeg',
+    imageAlt: 'A journey to literacy in design futures: Revelations from the global southh',
+    imageCredit: '',
+    sourceUrl: 'https://www.tandfonline.com/doi/full/10.1080/14606925.2024.2443700',
+    newsletterUrl: '',
+    isOtherWays: false
+  },
+   {
+    id: '73',
+    name: 'Reframing cityLabs: Worldbuilding as situated pedagogy for public design learning',
+    publishedAt: '2025-01-08',
+    question: '세계를 만드는 것이 세계를 이해하는 방법이 될 수 있을까?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+    tags: {
+  topics: ['공공 디자인 교육', '도시 미래탐색', '시티랩(CityLab)', '도시 재생', '사회적 전환', '시민적 상상력', '시스템적 사고'],
+  methods: ['월드빌딩(Worldbuilding)', '디자인 픽션(Design Fiction)', '미래 페르소나(Future Persona)', '스토리텔링(Storytelling)', '미래 시나리오', '상황적 학습(Situated Learning)', '공동 디자인(Co-design)'],
+  perspectives: ['상황적 교육(Situated Pedagogy)', '시민적 상상력(Civic Imagination)', '시스템적 사고(Systems Thinking)', '관계적 세계 구성', '집단적 미래 상상', '맥락 중심 디자인 교육'],
+  findings: [
+    '월드빌딩을 공공 디자인 학습을 위한 상황적 교육 방법으로 탐구',
+    '디자인 픽션과 페르소나 서사를 통해 미래 도시의 사회적 조건과 일상 경험을 연결',
+    '미래 세계의 공동 구성을 통해 복잡한 공공 시스템과 이해관계 탐구',
+    '도시 문제를 개별적인 디자인 대상이 아닌 상호 연결된 사회적 맥락에서 이해하는 교육 접근 제시'
+  ],
+},
+
+    image: './archive/73.png',
+    imageAlt: 'Reframing cityLabs: Worldbuilding as situated pedagogy for public design learning',
+    imageCredit: '',
+    sourceUrl: 'https://dl.designresearchsociety.org/drs-conference-papers/drs2026/researchpapers/408/',
+    newsletterUrl: '',
+    isOtherWays: false
+  },
+  {
+    id: '74',
+    name: 'Food for thought: exploring the future of food through AI-supported design fictions',
+    publishedAt: '2026-07-02',
+    question: '인공지능은 미래 상상력을 확장할까, 학습한 세계 안에 가둘까?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+    tags: {
+  topics: ['생성형 인공지능', '식생활의 미래', '디자인 픽션', '디자인 교육', '인간-AI 협업', '미래 상상력', 'AI 편향'],
+  methods: ['AI 지원 디자인 픽션(AI-supported Design Fiction)', '탐색형 프롬프팅(Exploratory Prompting)', '목표 지향형 프롬프팅(Goal-directed Prompting)', '미래 시나리오', '비판적 큐레이션(Critical Curation)', '프롬프트 분석', '성찰 기록 분석'],
+  perspectives: ['인간-AI 공동 창작(Human-AI Co-creation)', '비판적 AI 리터러시', '창작 주체성', '알고리즘 편향', '미래 상상의 다양성', '인간 중심 AI 활용'],
+  findings: [
+    '디자인 픽션 제작 과정에서 탐색형·목표 지향형·혼합형 AI 활용 방식 확인',
+    '탐색형 프롬프팅은 새로운 가능성의 발견에, 목표 지향형 프롬프팅은 구체적인 창작 의도의 구현에 활용',
+    '생성형 AI가 미래 상상의 표현 가능성을 확장하는 동시에 기존 고정관념과 낙관적 서사를 재생산할 수 있음을 관찰',
+    'AI 생성 결과에 대한 인간의 비판적 평가와 선별 및 편집의 중요성 강조'
+  ],
+},
+
+    image: './archive/74.png',
+    imageAlt: 'Food for thought: exploring the future of food through AI-supported design fictions',
+    imageCredit: '',
+    sourceUrl: 'https://www.cambridge.org/core/journals/proceedings-of-the-design-society/article/food-for-thought-exploring-the-future-of-food-through-aisupported-design-fictions/F45AC7BFDE387556429134B8FF7527C5',
+    newsletterUrl: '',
+    isOtherWays: false
+  },
+  
 
 
 ];
