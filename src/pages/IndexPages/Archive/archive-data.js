@@ -1662,7 +1662,159 @@ export const archiveItems = [
     newsletterUrl: 'https://makeways.stibee.com/p/12',
     isOtherWays: false
   },
-  
+  //26.12.16일 정리
+   {
+    id: '75',
+    name: 'Crafting semiotic riddles: Materiality and interpretive play in speculative design',
+    publishedAt: '2026-07-02',
+    question: '미래를 설명하는 대신 미래의 수수께끼를 디자인한다면?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+    tags: {
+  topics: [
+    '스페큘러티브 디자인',
+    '기호학',
+    '물질성',
+    '해석적 놀이',
+    '서사 이론',
+    '모호성',
+    '세계관 구축'
+  ],
+  methods: [
+    '기호학적 수수께끼(Semiotic Riddles)',
+    '지각적 가교(Perceptual Bridge)',
+    '서사적 단서 설계(Syuzhet)',
+    '이야기 세계 구성(Fabula)',
+    '물질적 프로토타이핑',
+    '해석적 놀이(Interpretive Play)',
+    '체화된 시나리오(Embodied Scenarios)'
+  ],
+  perspectives: [
+    '관객의 능동적 해석',
+    '해석적 개방성',
+    '의도적 불완전성',
+    '관계적 의미 형성',
+    '물질과 인간의 공동 참여',
+    '놀이 기반 미래 탐구'
+  ],
+  findings: [
+    '스페큘러티브 디자인 결과물을 해석을 유도하는 기호학적 수수께끼로 재정의',
+    '불완전한 서사적 단서를 통해 관객이 가상의 이야기 세계를 능동적으로 구성하도록 유도',
+    '단일 사물, 파편화된 사물의 집합, 체화된 시나리오라는 세 가지 단서 구성 방식 제시',
+    '물질성과 모호성을 미래의 의미를 공동으로 형성하는 놀이의 매개로 제안'
+  ],
+},
+
+    image: './archive/75.png',
+    imageAlt: 'Crafting semiotic riddles: Materiality and interpretive play in speculative design',
+    imageCredit: '',
+    sourceUrl: 'https://dl.designresearchsociety.org/drs-conference-papers/drs2026/researchpapers/260/',
+    newsletterUrl: 'https://makeways.stibee.com/p/13',
+    isOtherWays: false
+  },
+     {
+    id: '76',
+    name: 'Forking Futures: Fidelity and Resolution in Responsive PrototypingHistoricising Speculative Design with McLuhan’s Tetrad',
+    publishedAt: '2026-07-02',
+    question: '더 좋은 경험을 만들기 위해 반드시 더 좋은 사물을 만들어야 하는 것일까?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+    tags: {
+  topics: [
+    '미래 탐구',
+    '프로토타이핑',
+    '경험 디자인',
+    '경험 충실도',
+    '프로토타입 해상도',
+    '디자인 교육',
+    '디자인 윤리'
+  ],
+  methods: [
+    'FIRE Map(Fidelity/Resolution Map)',
+    '반응적 프로토타이핑(Responsive Prototyping)',
+    '경험적 미래 탐구(Experiential Futuring)',
+    '가상적 믿음 형성(Make-believe)',
+    '프로토타이핑 사례 분석',
+    '미래 탐구 퍼실리테이션'
+  ],
+  perspectives: [
+    '경험 중심 프로토타이핑',
+    '참여자 중심 미래 탐구',
+    '생성적 디자인 실천',
+    '상황에 반응하는 디자인',
+    '윤리적 프로토타이핑',
+    '책임 있는 미래 탐구(Response-able Futuring)'
+  ],
+  findings: [
+    '프로토타입의 해상도와 경험의 충실도를 서로 구분되는 차원으로 재정의',
+    '두 차원의 관계와 변화를 탐색하기 위한 FIRE Map 프레임워크 제안',
+    '높은 수준의 사물 구현이 반드시 높은 경험 충실도를 보장하지는 않음을 설명',
+    '참여자의 반응과 탐구 목적에 따라 프로토타이핑 전략을 유연하게 조정할 필요성 강조'
+  ],
+},
+
+    image: './archive/76.png',
+    imageAlt: 'Forking Futures: Fidelity and Resolution in Responsive PrototypingHistoricising Speculative Design with McLuhan’s Tetrad',
+    imageCredit: '',
+    sourceUrl: 'https://dl.designresearchsociety.org/drs-conference-papers/drs2026/researchpapers/7/',
+    newsletterUrl: 'https://makeways.stibee.com/p/13',
+    isOtherWays: false
+  },
+  {
+    id: '77',
+    name: 'Making Futures with Textiles: Boundaries, Practice, Sustainability',
+    publishedAt: '2026-07-02',
+    question: '미래는 상상하는 것이 아니라, 만드는 과정에서 발견되는 것일까?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+    tags: {
+  topics: [
+    '미래 탐구',
+    '텍스타일 디자인',
+    '물질성',
+    '공예 실천',
+    '지속가능성',
+    '암묵적 지식',
+    '다원적 미래'
+  ],
+  methods: [
+    '실천 기반 민족지 연구(Practice-Based Ethnography)',
+    '패치워크 도제 연구(Patchwork Apprenticeship)',
+    '병행 제작(Parallel Making)',
+    '만들기를 통한 사고(Thinking through Making)',
+    '물질 기반 탐구(Material-Based Inquiry)',
+    '자수 기반 분석',
+    '참여 관찰(Participant Observation)'
+  ],
+  perspectives: [
+    '물질적 행위성(Material Agency)',
+    '체화된 지식(Embodied Knowledge)',
+    '상황적 지식(Situated Knowledge)',
+    '관계적 지식 형성',
+    '다원세계(Pluriverse)',
+    '돌봄과 지속가능성',
+    '실천을 통한 미래 형성'
+  ],
+  findings: [
+    '제작 과정에서 발생하는 물질의 저항과 제약을 새로운 지식과 가능성의 원천으로 해석',
+    '연구자와 제작자가 함께 만드는 병행 제작을 통해 암묵적이고 체화된 지식을 탐구',
+    '자수와 금속공예 등의 제작 행위를 연구 자료의 분석과 해석에 활용',
+    '지역의 문화적 가치와 사회적 관계에 따라 서로 다른 지속가능성의 실천 방식이 형성됨을 설명',
+    '미래를 사전에 예측하거나 상상하는 대상이 아닌 현재의 제작과 관계 속에서 형성되는 가능성으로 제안'
+  ],
+},
+
+    image: './archive/77.png',
+    imageAlt: 'Making Futures with Textiles: Boundaries, Practice, Sustainability',
+    imageCredit: '',
+    sourceUrl: 'https://dl.designresearchsociety.org/drs-conference-papers/drs2026/researchpapers/6/',
+    newsletterUrl: 'https://makeways.stibee.com/p/13',
+    isOtherWays: false
+  },
+
 
 
 ];
