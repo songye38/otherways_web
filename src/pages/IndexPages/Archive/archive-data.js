@@ -1814,6 +1814,324 @@ export const archiveItems = [
     newsletterUrl: 'https://makeways.stibee.com/p/13',
     isOtherWays: false
   },
+  //26.12.23일 정리
+  {
+    id: '78',
+    name: 'Methodological Application of Future Envisioning: A Speculative Design Case Study in an Organisational Context',
+    publishedAt: '2026-02-01',
+    question: '더 다양한 미래를 상상하기 위해 오히려 질문의 범위를 좁혀야 한다면?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+    tags: {
+  topics: [
+    '미래 탐구',
+    '스페큘러티브 디자인',
+    '포용적 도시 이동성',
+    '접근성',
+    '참여적 디자인',
+    '난제(Wicked Problems)',
+    '미래 상상'
+  ],
+  methods: [
+    '역전된 더블 다이아몬드(Inverted Double Diamond)',
+    '미래 구상(Future Envisioning)',
+    '사용자 여정 지도(Journey Mapping)',
+    '참여자 주도 문제 선택',
+    '미래 변화 요인 카드',
+    '최선·최악 시나리오(Best–Worst Scenarios)',
+    '참여적 미래 탐구 워크숍'
+  ],
+  perspectives: [
+    '수렴을 통한 발산',
+    '경험 기반 미래 탐구',
+    '참여자의 자기결정권',
+    '포용적 미래 형성',
+    '상황적 접근성',
+    '문제 재구성',
+    '상상력의 방법론적 지원'
+  ],
+  findings: [
+    '미래 탐구의 초기 단계에서 문제의 범위를 좁히는 수렴적 활동이 이후의 발산적 상상을 지원함',
+    '참여자의 실제 이동 경험을 미래 탐구의 출발점으로 활용하는 방법을 제시',
+    '기술·환경·교통 인프라·사회·경제의 변화 요인을 통해 다양한 미래 가능성을 탐색',
+    '새로운 이동 기술뿐 아니라 정보 접근성, 자율성, 독립성이 중요한 미래 요구로 나타남',
+    '포용적 미래 탐구를 위해 구두 응답과 기록 보조 등 유연한 참여 방식이 필요함을 확인'
+  ],
+},
+
+    image: './archive/78.png',
+    imageAlt: 'Methodological Application of Future Envisioning: A Speculative Design Case Study in an Organisational Context',
+    imageCredit: '',
+    sourceUrl: 'https://aodr.org/_common/do.php?a=full&b=12&bidx=4361&aidx=48502',
+    newsletterUrl: '',
+    isOtherWays: false
+  },
+
+  {
+    id: '79',
+    name: 'Beyond ‘The Circle’: Triangles, stories, and sociotechnical futures',
+    publishedAt: '2026-07-06',
+    question: '소설 속 세계를 다르게 해석하는 것이 새로운 미래를 디자인하는 방법이 될 수 있을까?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+    tags: {
+  topics: [
+    '미래 탐구',
+    '문학적 미래학(Literary Futures)',
+    '사회기술적 미래',
+    '디자인 픽션',
+    '비판적 문학 해석',
+    '디지털 감시',
+    '대안적 미래 서사'
+  ],
+  methods: [
+    '미래 삼각형(Futures Triangle)',
+    '문학적 해석 렌즈(Literary Lenses)',
+    '소설 기반 미래 탐구',
+    '비판적 텍스트 분석',
+    '대안적 서사 창작',
+    '비동기식 미래 탐구 워크숍'
+  ],
+  perspectives: [
+    '문학을 통한 미래 탐구',
+    '사회기술적 상상',
+    '해석의 다원성',
+    '기술과 권력의 관계',
+    '과거·현재·미래의 상호작용',
+    '서사를 통한 세계 재구성',
+    '비판적 미래 문해력'
+  ],
+  findings: [
+    '기존 소설을 미래 탐구를 위한 방법론적 자원으로 활용하는 접근을 제시',
+    '다양한 문학적 해석 관점을 통해 기술 중심 미래에 내재된 사회적 전제와 권력관계를 탐구',
+    '미래 삼각형을 활용해 과거의 무게, 현재의 추진력, 미래의 견인력 사이의 관계를 분석',
+    '허구적 세계와 현실 사회를 연결하여 사회기술적 미래의 가능성을 탐색',
+    '기존 서사의 비판적 해석을 대안적 미래 이야기의 창작으로 연결하는 방법을 제안'
+  ],
+},
+
+    image: './archive/79.png',
+    imageAlt: 'Beyond ‘The Circle’: Triangles, stories, and sociotechnical futures',
+    imageCredit: '',
+    sourceUrl: 'https://research.tudelft.nl/en/publications/beyond-the-circle-triangles-stories-and-sociotechnical-futures/',
+    newsletterUrl: 'https://makeways.stibee.com/p/14',
+    isOtherWays: false
+  },
+   {
+    id: '80',
+    name: 'Making futures with urban experiments: picturing, preparing and persuading',
+    publishedAt: '2026-01-14',
+    question: '미래를 경험하게 만드는 디자인은 가능성을 열어주는 도구일까, 특정한 미래를 선택하도록 유도하는 도구일까?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+    tags: {
+  topics: [
+    '미래 탐구',
+    '도시 실험(Urban Experiments)',
+    '도시 이동성',
+    '사회기술적 전환',
+    '미래의 정치성',
+    '도시 디지털 트윈',
+    '미래 거버넌스'
+  ],
+  methods: [
+    '미래 형성 기법(Techniques of Futuring)',
+    '현실 환경 실험(In Vivo Experimentation)',
+    '시뮬레이션 실험(In Silico Experimentation)',
+    '미래 시각화(Picturing)',
+    '미래 준비(Preparing)',
+    '미래 설득(Persuading)',
+    '비교 사례 연구(Comparative Case Study)',
+    '질적 인터뷰 및 문서 분석'
+  ],
+  perspectives: [
+    '미래의 수행성(Performativity)',
+    '수행적 권위(Performative Authority)',
+    '미래 형성의 정치성',
+    '실험을 통한 미래 정당화',
+    '기술과 제도의 상호작용',
+    '미래 표현과 권력의 관계',
+    '미래의 선택적 구성'
+  ],
+  findings: [
+    '도시 실험이 미래를 탐색하는 수단인 동시에 특정 미래를 형성하는 실천임을 설명',
+    '미래의 시각화·준비·설득이라는 세 가지 상호연관된 미래 형성 활동을 제시',
+    '현실 환경에서의 실험과 디지털 시뮬레이션이 서로 다른 방식으로 미래를 구성함을 분석',
+    '실험을 통해 특정 미래가 현실적이고 실행 가능한 대안으로 인식되는 과정을 탐구',
+    '미래를 구체화하는 활동이 대안적 가능성을 열어주는 동시에 다른 가능성을 제한할 수 있음을 보여줌'
+  ],
+},
+    image: './archive/80.png',
+    imageAlt: 'Making futures with urban experiments: picturing, preparing and persuading',
+    imageCredit: '',
+    sourceUrl: 'https://link.springer.com/article/10.1186/s42854-026-00089-x',
+    newsletterUrl: 'https://makeways.stibee.com/p/14',
+    isOtherWays: false
+  },
+  {
+    id: '81',
+    name: 'What if we designed the conditions for imagination rather than asking people to imagine?',
+    publishedAt: '2026-01-01',
+    question: '상상력을 요구하는 대신, 상상력이 발생할 수 있는 조건을 디자인한다면?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+   tags: {
+  topics: [
+    '스페큘러티브 디자인',
+    '참여적 미래 탐구',
+    '스페큘러티브 공동디자인',
+    '상상력',
+    '불확실성',
+    '체화된 미래 탐구',
+    '워크숍 디자인'
+  ],
+  methods: [
+    '스페큘러티브 공동디자인(Speculative Co-design)',
+    '6단계 미래 탐구 프레임워크',
+    '행동 휠(Action Wheel)',
+    '서사적 설정(Narrative Setting)',
+    '행동 구현 단서(Enactment Cue)',
+    '참여형 미래 워크숍',
+    '퍼실리테이션 디자인'
+  ],
+  perspectives: [
+    '상상력을 위한 조건 설계',
+    '체화된 상상(Embodied Imagination)',
+    '참여자의 역량 강화',
+    '행위 기반 미래 탐구',
+    '집단적 의미 형성',
+    '구조화된 개방성',
+    '불확실성을 통한 가능성 탐색'
+  ],
+  findings: [
+    '불확실한 미래를 공동으로 탐구하기 위한 구조화된 워크숍 프레임워크를 제안',
+    '행동 휠과 서사적 설정, 행동 구현 단서를 활용하는 미래 상상 방법을 제시',
+    '추상적인 미래 상상을 구체적인 행동과 상황에 연결하는 접근을 탐구',
+    '참여자의 역량 강화와 참여 역학(Empowerment Dynamics)을 공동 미래 탐구의 주요 요소로 다룸'
+  ],
+},
+
+    image: './archive/81.png',
+    imageAlt: 'What if we designed the conditions for imagination rather than asking people to imagine?',
+    imageCredit: '',
+    sourceUrl: 'https://openaccess.cms-conferences.org/publications/book/978-1-964867-86-1/article/978-1-964867-86-1_2',
+    newsletterUrl: '',
+    isOtherWays: false
+  },
+   {
+    id: '82',
+    name: 'Speculating for Epiplexity: How to Learn the Most from Speculative Design?',
+    publishedAt: '2026-02-25',
+    question: '우리를 놀라게 하는 디자인과 새로운 것을 배우게 하는 디자인은 어떻게 다른가?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+   tags: {
+  topics: [
+    '스페큘러티브 디자인',
+    '에피플렉시티(Epiplexity)',
+    '디자인 평가',
+    '정보 이론',
+    '학습과 지식 형성',
+    '디자인 도발',
+    '인지적 자원'
+  ],
+  methods: [
+    '에피플렉시티 평가(Epiplexity Audit)',
+    '4분면 진단 지도',
+    '45문항 자기평가 체크리스트',
+    '구조적 정보 분석',
+    '잔여 엔트로피 분석',
+    '관찰자 의존성 평가',
+    '성찰적 디자인 평가'
+  ],
+  perspectives: [
+    '학습 중심 디자인 평가',
+    '구조화된 도발(Structured Provocation)',
+    '전이 가능한 지식(Transferable Knowledge)',
+    '관찰자 의존적 정보',
+    '제한된 인지적 자원',
+    '놀라움과 학습의 구분',
+    '미학적 자극과 정보적 가치의 구분'
+  ],
+  findings: [
+    '스페큘러티브 디자인을 제한된 인지적 자원 안에서 이루어지는 정보 처리 과정으로 재해석',
+    '감정적 충격이나 시각적 놀라움이 반드시 새로운 학습과 통찰로 이어지는 것은 아님을 지적',
+    '학습 가능한 구조적 정보와 잔여 엔트로피를 기준으로 디자인을 네 가지 유형으로 구분',
+    '관찰자의 배경지식과 해석 시간, 참여 조건에 따라 동일한 디자인의 학습 가치가 달라질 수 있음을 설명',
+    '다른 맥락으로 전이 가능한 지식의 발견을 스페큘러티브 디자인의 평가 기준으로 제안',
+    '디자인의 학습 가치를 성찰하기 위한 개념적 평가 프레임워크와 자기점검 도구를 제시'
+  ],
+},
+    image: './archive/82.png',
+    imageAlt: 'Speculating for Epiplexity: How to Learn the Most from Speculative Design?',
+    imageCredit: '',
+    sourceUrl: 'https://arxiv.org/pdf/2602.22132',
+    newsletterUrl: 'https://makeways.stibee.com/p/14',
+    isOtherWays: false
+  },
+    {
+    id: '83',
+    name: 'Methodological Application of Speculative Provocation: A Speculative Design Case Study in an Organisational Context',
+    publishedAt: '2026-11-01',
+    question: '하나의 미래를 구체적으로 디자인함으로써, 현재의 문제를 더욱 복잡하게 바라볼 수 있을까?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+    tags: {
+  topics: [
+    '스페큘러티브 디자인',
+    '사변적 도발(Speculative Provocation)',
+    '조직적 디자인',
+    '난제(Wicked Problems)',
+    '포용적 도시 이동성',
+    '가치 충돌',
+    '비판적 성찰',
+    '생성형 인공지능'
+  ],
+  methods: [
+    '역전된 더블 다이아몬드(Inverted Double Diamond)',
+    '사변적 도발(Speculative Provocation)',
+    '도발적 프로토타이핑(Provotyping)',
+    '미래 사물 디자인(Speculative Artefact Design)',
+    '생성형 AI 기반 미래 시각화',
+    '촉진된 비판적 대화(Facilitated Critical Dialogue)',
+    '포커스 그룹 및 후속 인터뷰',
+    '귀납적 주제 분석(Inductive Thematic Analysis)',
+    '성찰적 실천(Reflective Practice)'
+  ],
+  perspectives: [
+    '문제 해결에서 문제 재구성으로의 전환',
+    '사물의 수렴과 사고의 발산',
+    '가치 충돌을 통한 지식 형성',
+    '미래 사물을 매개로 한 성찰',
+    '개연성과 비판적 거리',
+    '퍼실리테이션의 방법론적 역할',
+    '사회기술적 상호의존성',
+    '사고의 확장과 심화'
+  ],
+  findings: [
+    '하나의 미래 개념을 구체적인 사물로 표현하고 이를 통해 비판적 사고를 확장하는 방법론을 제시',
+    'Transform과 Provoke 단계의 목적, 인지 방식, 전략, 분위기, 산출물을 구분',
+    '가상의 접근성 서비스를 매개로 개인의 권한과 규제, 기술적 지원과 배제 등 다섯 가지 가치 충돌을 발견',
+    '사실적인 AI 생성 이미지가 미래의 개연성을 높이는 동시에 신뢰성에 대한 의문을 발생시킬 수 있음을 확인',
+    '문제 해결 중심의 조직적 사고를 비판적 성찰로 전환하기 위한 퍼실리테이션의 중요성을 설명',
+    '공동논의 이후의 개인적 성찰 시간이 기존에 발견한 가치 충돌을 심화하는 데 기여할 가능성을 보여줌'
+  ],
+},
+
+    image: './archive/83.png',
+    imageAlt: 'Methodological Application of Speculative Provocation: A Speculative Design Case Study in an Organisational Context',
+    imageCredit: '',
+    sourceUrl: 'http://aodr.org/_common/do.php?a=full&b=12&bidx=4605&aidx=51636',
+    newsletterUrl: '',
+    isOtherWays: false
+  },
+
 
 
 
