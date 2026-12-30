@@ -2290,7 +2290,7 @@ export const archiveItems = [
     imageAlt: 'Stories for Slower Futures',
     imageCredit: '',
     sourceUrl: 'https://www.superlativefutures.com/projects/storiesforslowerfutures',
-    newsletterUrl: '',
+    newsletterUrl: 'https://makeways.stibee.com/p/15',
     isOtherWays: false
   },
   {
@@ -2344,7 +2344,7 @@ export const archiveItems = [
     imageAlt: 'Citizen Manifesto',
     imageCredit: '',
     sourceUrl: 'https://ars.electronica.art/futurelab/en/citizen-manifesto',
-    newsletterUrl: '',
+    newsletterUrl: 'https://makeways.stibee.com/p/15',
     isOtherWays: false
   },
   {
@@ -2398,7 +2398,7 @@ export const archiveItems = [
     imageAlt: 'OUR BR00D — OMSK Social Club',
     imageCredit: '',
     sourceUrl: 'https://omsksocial.club/our-br00d.html',
-    newsletterUrl: '',
+    newsletterUrl: 'https://makeways.stibee.com/p/15',
     isOtherWays: false
   },
   {
