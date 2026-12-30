@@ -2394,7 +2394,7 @@ export const archiveItems = [
   ]
 },
 
-    image: './archive/88.jpeg',
+    image: './archive/88.jpg',
     imageAlt: 'OUR BR00D — OMSK Social Club',
     imageCredit: '',
     sourceUrl: 'https://omsksocial.club/our-br00d.html',
