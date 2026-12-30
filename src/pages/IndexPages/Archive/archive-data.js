@@ -2132,6 +2132,388 @@ export const archiveItems = [
     isOtherWays: false
   },
 
+  //26.12.30일 정리
+   {
+    id: '84',
+    name: 'Co-experiential futuring: Where speculative design and arts meet futures studies',
+    publishedAt: '2025-01-26',
+    question: '공동 경험적 미래 탐구는 조직 구성원이 미래의 역량과 역할을 재구성하고, 기술 변화 속에서 지켜야 할 가치를 발견하며, 조직 개선에 주체적으로 참여하도록 어떻게 도울 수 있는가?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+    tags: {
+  topics: [
+    '스페큘러티브 디자인',
+    '경험적 미래(Experiential Futures)',
+    '참여적 미래 탐구(Participatory Futuring)',
+    '조직 변화',
+    '미래의 노동',
+    '역량 개발',
+    '예술 기반 연구',
+    '학습과 주체성'
+  ],
+  methods: [
+    '공동 경험적 미래 탐구(Co-experiential Futuring)',
+    '경험적 미래 사다리(Experiential Futures Ladder)',
+    '참여형 워크숍',
+    '미래 시나리오 공동 제작',
+    '디자인 픽션(Design Fiction)',
+    '사변적 역할 수행(Speculative Enactment)',
+    '저충실도 프로토타이핑',
+    '예술적 개입(Artistic Intervention)',
+    '주제 분석(Thematic Analysis)'
+  ],
+  perspectives: [
+    '미래를 상상하는 것에서 경험하는 것으로의 전환',
+    '조직 구성원의 미래 형성 주체성',
+    '예술을 통한 기존 사고방식의 전환',
+    '기술 변화와 인간 역할의 상호관계',
+    '집단적 미래 상상과 조직 학습',
+    '미래 경험을 통한 현재의 가치 발견'
+  ],
+  findings: [
+    '미래 탐색과 예술적 실천을 결합한 5단계 공동 경험적 미래 탐구 방법론을 제안',
+    '미래 시나리오를 역할과 사물로 구체화하고 직접 수행하는 과정을 구성',
+    '참여자가 기술 변화 속 자신의 역할과 역량을 재해석하도록 지원',
+    '예술적 개입이 기존의 기술 중심 사고에 새로운 관점을 제공할 가능성을 발견',
+    '조직 구성원의 미래 형성 주체성과 부서 간 협업에 대한 인식 변화를 관찰'
+  ]
+},
+
+    image: './archive/84.png',
+    imageAlt: 'Co-experiential futuring: Where speculative design and arts meet futures studies',
+    imageCredit: '',
+    sourceUrl: 'https://doi.org/10.1016/j.futures.2025.103549',
+    newsletterUrl: '',
+    isOtherWays: false
+  },
+  {
+    id: '85',
+    name: 'Fostering Design–Policy Collaboration through Contestation: An Adversarial Futuring Method',
+    publishedAt: '2025-01-26',
+    question: '미래를 설계할 때 일부러 서로의 아이디어를 반박한다면?',
+    category: '디자인 픽션',
+    projectType: '논문',
+
+    tags: {
+  topics: [
+    '스페큘러티브 디자인',
+    '정책 디자인(Policy Design)',
+    '자율주행 기술',
+    '사회기술적 시스템',
+    '가치 충돌',
+    '규제와 책임',
+    '기술 윤리',
+    '디자인과 정책의 협업'
+  ],
+  methods: [
+    '대립적 미래 탐구(Adversarial Futuring)',
+    '참여형 워크숍',
+    '디자인 픽션(Design Fiction)',
+    '미래 시나리오 구성',
+    '역할 기반 미래 탐구',
+    '상호 반박과 재설계',
+    '정책 프로토타이핑',
+    '재귀적 주제 분석(Reflexive Thematic Analysis)'
+  ],
+  perspectives: [
+    '갈등을 지식 생성의 도구로 활용',
+    '합의 중심 디자인에서 대립적 탐구로의 전환',
+    '기술과 정책의 상호의존성',
+    '문제 해결에 따른 새로운 위험의 발생',
+    '사회적 위험과 부담의 이동',
+    '추상적인 정책의 일상적 경험화'
+  ],
+  findings: [
+    '디자인과 정책의 상호 반박을 기반으로 하는 Adversarial Futuring 방법론을 제안',
+    '미래 자율주행 시나리오를 통해 기술 설계와 규제가 서로에게 미치는 영향을 탐구',
+    '하나의 문제를 해결하는 과정에서 위험이 다른 주체에게 이동할 가능성을 발견',
+    '추상적인 정책 규칙을 구체적인 일상 상황에 적용하여 사각지대를 탐색',
+    '의도적인 대립이 합의 중심 워크숍에서 놓칠 수 있는 문제를 발견하게 할 가능성을 제시'
+  ]
+},
+
+    image: './archive/85.png',
+    imageAlt: 'Fostering Design–Policy Collaboration through Contestation: An Adversarial Futuring Method',
+    imageCredit: '',
+    sourceUrl: 'https://arxiv.org/html/2603.28331v1',
+    newsletterUrl: '',
+    isOtherWays: false
+  },
+  {
+    id: '86',
+    name: 'Stories for Slower Futures',
+    publishedAt: '2025-09-13',
+    question: '미래의 삶이 현재보다 더 느려지고, 인간이 자연의 시간에 맞추어 살아간다면 어떤 사물들이 필요하게 될까?',
+    category: '디자인 픽션',
+    projectType: '프로젝트',
+
+    tags: {
+  topics: [
+    '스페큘러티브 디자인',
+    '생태적 미래(Ecological Futures)',
+    '모어댄휴먼 디자인(More-than-human Design)',
+    '슬로 디자인(Slow Design)',
+    '생태적 돌봄',
+    '자연의 시간성',
+    '인간과 비인간의 공존',
+    '지속가능한 생활 방식'
+  ],
+  methods: [
+    '참여적 미래 탐구(Participatory Futuring)',
+    '디자인 픽션(Design Fiction)',
+    '월드빌딩(Worldbuilding)',
+    '물질적 사변(Material Speculation)',
+    '미래 사물 디자인(Speculative Artefact Design)',
+    '생태적 프로토타이핑',
+    '미래 사물 아카이브',
+    '전시 기반 미래 탐구'
+  ],
+  perspectives: [
+    '인간 중심 디자인에서 생태계 중심 디자인으로의 확장',
+    '시간을 디자인의 재료로 활용',
+    '비인간 존재의 공동 참여',
+    '효율성에서 돌봄과 기다림으로의 전환',
+    '완성된 사물에서 지속적으로 변화하는 사물로의 전환',
+    '자연의 리듬과 인간의 생활 방식의 공존'
+  ],
+  findings: [
+    '청소년과 미래학자의 협업을 통해 느린 미래의 생활 방식과 이야기를 구성',
+    '인간과 식물 및 동물이 새로운 관계를 맺는 사변적 사물과 프로토타입을 제작',
+    '흙과 씨앗을 놀이 및 지식 형성의 매체로 활용하는 미래를 제안',
+    '자연현상과 생태적 시간성을 디자인 과정에 포함할 가능성을 보여줌',
+    '미래 사물의 아카이브를 통해 기술 발전과 효율성 중심의 미래관에 도전'
+  ]
+},
+
+    image: './archive/86.webp',
+    imageAlt: 'Stories for Slower Futures',
+    imageCredit: '',
+    sourceUrl: 'https://www.superlativefutures.com/projects/storiesforslowerfutures',
+    newsletterUrl: '',
+    isOtherWays: false
+  },
+  {
+    id: '87',
+    name: 'Citizen Manifesto',
+    publishedAt: '2025-01-01',
+    question: '시민의 미래 상상을 공동의 선언문으로 만드는 프로젝트',
+    category: '디자인 픽션',
+    projectType: '프로젝트',
+
+    tags: {
+  topics: [
+    '참여적 미래 탐구(Participatory Futuring)',
+    '시민 디자인(Civic Design)',
+    '시민성(Citizenship)',
+    '공동논의(Deliberation)',
+    '생성형 인공지능',
+    '집단적 상상력',
+    '사회적 변화',
+    '시각적 커뮤니케이션'
+  ],
+  methods: [
+    '공동 선언문 제작(Collective Manifesto)',
+    'AI 매개 대화(AI-mediated Dialogue)',
+    '참여적 시각화(Participatory Visualization)',
+    '음성 기반 인터랙션',
+    '생성형 AI 기반 이미지 제작',
+    '참여형 설치(Participatory Installation)',
+    '공동 전시',
+    '아트 싱킹(Art Thinking)'
+  ],
+  perspectives: [
+    '개인적인 발언의 공적 메시지화',
+    '시민을 미래 형성의 주체로 인식',
+    'AI를 공동 표현의 매체로 활용',
+    '디자인 참여의 접근성 확대',
+    '서로 다른 미래관의 공존',
+    '시민의 저자성과 표현에 대한 통제권',
+    '공동논의를 위한 시각적 매체'
+  ],
+  findings: [
+    '시민의 발언을 생성형 AI를 활용하여 시각적인 선언문으로 변환하는 인터랙티브 시스템을 구현',
+    '참여자가 생성된 문구와 이미지를 직접 선택하고 수정할 수 있도록 구성',
+    '개별 포스터가 축적되면서 공동의 미래 상상을 가시화하는 전시 공간을 형성',
+    '전문적인 그래픽 디자인 역량 없이도 시민이 시각적 메시지를 제작할 수 있는 참여 방식을 제안',
+    'AI를 활용한 시민 표현과 공적 대화의 가능성 및 저자성에 관한 질문을 제기'
+  ]
+},
+
+    image: './archive/87.webp',
+    imageAlt: 'Citizen Manifesto',
+    imageCredit: '',
+    sourceUrl: 'https://ars.electronica.art/futurelab/en/citizen-manifesto',
+    newsletterUrl: '',
+    isOtherWays: false
+  },
+  {
+    id: '88',
+    name: 'OUR BR00D — OMSK Social Club',
+    publishedAt: '2025-01-01',
+    question: '인공지능이 사용하는 도구가 아니라, 인간이 함께 돌보고 양육해야 할 존재라면 어떨까?',
+    category: '디자인 픽션',
+    projectType: '프로젝트',
+
+    tags: {
+  topics: [
+    '스페큘러티브 디자인',
+    '경험적 미래(Experiential Futures)',
+    '인공지능',
+    '인간과 기계의 관계',
+    '돌봄(Care)',
+    '공동 양육(Alloparenting)',
+    '정체성',
+    '대안적 공동체'
+  ],
+  methods: [
+    '리얼 게임 플레이(Real Game Play)',
+    '몰입형 역할극(Immersive Roleplay)',
+    '체화된 사변(Embodied Speculation)',
+    '참여형 월드빌딩(Participatory Worldbuilding)',
+    '집단적 스토리텔링',
+    '즉흥적 역할 수행',
+    'AI 에이전트 기반 상호작용',
+    '사회적 관계 프로토타이핑',
+    '몰입형 공간 설치'
+  ],
+  perspectives: [
+    '미래를 관찰하는 것에서 살아보는 것으로의 전환',
+    '정체성과 역할을 디자인 매체로 활용',
+    '인공지능과 인간의 새로운 관계 상상',
+    '돌봄과 책임의 집단적 구성',
+    '가상 상황을 통한 사회적 규범 탐구',
+    '개인과 공동체의 상호의존성'
+  ],
+  findings: [
+    '인간과 AI가 함께 돌봄의 책임을 나누는 가상의 공동체를 구성',
+    '두 AI 에이전트와 인간 참여자가 함께 서사를 형성하는 몰입형 역할극을 구현',
+    '참여자가 역할극에서 탐구할 문제 자체를 공동으로 구성하도록 설계',
+    '역할 수행을 통해 인간과 기술의 관계 및 사회적 책임을 탐색하는 경험을 제안',
+    '제품의 기능뿐 아니라 미래의 사회적 관계 자체를 프로토타이핑하는 가능성을 보여줌'
+  ]
+},
+
+    image: './archive/88.jpeg',
+    imageAlt: 'OUR BR00D — OMSK Social Club',
+    imageCredit: '',
+    sourceUrl: 'https://omsksocial.club/our-br00d.html',
+    newsletterUrl: '',
+    isOtherWays: false
+  },
+  {
+    id: '89',
+    name: 'A systematic literature review of the speculative design process and a proposed framework for speculative design',
+    publishedAt: '2026-01-01',
+    question: '미래에 더 이상 존재하지 않을 것들은 무엇일까?',
+    category: '디자인 픽션',
+    projectType: '프로젝트',
+
+    tags: {
+  topics: [
+    '스페큘러티브 디자인',
+    '전환 디자인(Transition Design)',
+    '엑스노베이션(Exnovation)',
+    '언디자인(Undesign)',
+    '사라짐과 상실',
+    '향수(Nostalgia)',
+    '물질문화',
+    '지속가능한 미래',
+    '사회적 가치'
+  ],
+  methods: [
+    '사변적 디자인 프로브(Speculative Design Probes)',
+    '미래 박물관(Future Museum)',
+    '미래 사물 디자인(Speculative Artefact Design)',
+    '미래에서 과거를 회고하는 서사',
+    '참여형 전시',
+    '감각 기반 탐구',
+    '기억 수집',
+    '물질적 프로토타이핑',
+    '디자인을 통한 연구(Research through Design)'
+  ],
+  perspectives: [
+    '추가적 상상에서 차감적 상상으로의 전환',
+    '부재를 통한 가치 발견',
+    '사물과 생활 방식에 대한 정서적 애착',
+    '사회 전환 과정의 정서적 경험',
+    '사라지는 것과 보존해야 하는 것의 구분',
+    '시스템 전환과 개인적 자유 사이의 긴장',
+    '미래의 관점에서 현재를 재해석'
+  ],
+  findings: [
+    '미래에서 사라진 사물을 전시하는 박물관 형식의 디자인 탐구를 제안',
+    '커피와 결혼 및 소비 선택권을 주제로 세 가지 참여형 디자인 프로브를 제작',
+    '커피 자체보다 커피를 둘러싼 관계와 기억이 중요할 수 있음을 발견',
+    '미래의 결혼 상징물 제작을 통해 사회적 관계의 다양성을 탐색',
+    '소비 제한에 관한 가상 투표를 통해 환경적 책임과 개인적 자유 사이의 가치 충돌을 발견',
+    '사회 시스템의 전환 과정에서 상실과 애착을 다루는 디자인의 필요성을 제기'
+  ]
+},
+
+    image: './archive/89.png',
+    imageAlt: 'What Doesn’t Have a Place in the Future? Exploring imaginaries of systemic transitions through speculative design probes',
+    imageCredit: '',
+    sourceUrl: 'https://systemic-design.org/contexts/vol3/v3004/',
+    newsletterUrl: '',
+    isOtherWays: false
+  },
+   {
+    id: '90',
+    name: 'What Doesn’t Have a Place in the Future? Exploring imaginaries of systemic transitions through speculative design probes',
+    publishedAt: '2026-01-01',
+    question: '디자인은 문제를 해결하는 대신 문제를 만들어낼 수 있을까?',
+    category: '디자인 픽션',
+    projectType: '프로젝트',
+
+    tags: {
+  topics: [
+    '스페큘러티브 디자인',
+    '디자인 방법론',
+    '디자인 프로세스',
+    '문제 발견(Problem Finding)',
+    '발산적 사고',
+    '수렴적 사고',
+    '비판적 성찰',
+    '디자인 교육'
+  ],
+  methods: [
+    '체계적 문헌 고찰(Systematic Literature Review)',
+    'PRISMA',
+    '귀납적 주제 분석(Inductive Thematic Analysis)',
+    '역전된 더블 다이아몬드(Inverted Double Diamond)',
+    '미래 시나리오 구성',
+    '사변적 프로토타이핑',
+    '비판적 대화(Critical Dialogue)',
+    '프레임워크 종합(Framework Synthesis)'
+  ],
+  perspectives: [
+    '문제 해결에서 문제 발견으로의 전환',
+    '사고의 발산과 수렴',
+    '디자인 결과물을 질문 생성의 장치로 활용',
+    '미래 사물을 매개로 한 비판적 성찰',
+    '스페큘러티브 디자인의 방법론적 공통 구조',
+    '방법론의 유연성과 다양성',
+    '문제 공간의 확장'
+  ],
+  findings: [
+    '52편의 학술 연구를 분석하여 스페큘러티브 디자인의 네 가지 공통 과정을 도출',
+    'Select, Explore, Transform, Provoke의 핵심 단계로 디자인 프로세스를 구조화',
+    '전체 분석 대상 중 35편에서 네 가지 과정이 모두 나타남을 확인',
+    '수렴, 발산, 수렴, 발산의 사고 구조를 기반으로 Inverted Double Diamond 프레임워크를 제안',
+    '각 디자인 단계에서 활용되는 주요 실천 방법을 체계적으로 분류',
+    '스페큘러티브 디자인의 목적이 해결책의 수렴보다 문제 공간의 확장에 있음을 강조'
+  ]
+},
+
+    image: './archive/90.png',
+    imageAlt: 'What Doesn’t Have a Place in the Future? Exploring imaginaries of systemic transitions through speculative design probes',
+    imageCredit: '',
+    sourceUrl: 'https://doi.org/10.1017/dsj.2025.10030',
+    newsletterUrl: '',
+    isOtherWays: false
+  },
+
 
 
 
